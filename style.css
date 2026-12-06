@@ -1,3 +1,19 @@
+@font-face {
+  font-family: "Inter";
+  src: url("assets/fonts/inter-v20-latin-regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("assets/fonts/inter-v20-latin-700.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
 :root {
   color-scheme: light;
   --ink: #18181B;
@@ -12,7 +28,7 @@
   --todo-bg: #FFF7ED;
   --todo-border: #C2410C;
   --content-width: 1160px;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
 }
@@ -230,6 +246,17 @@ h3 { margin-bottom: .65rem; font-size: 1.28rem; }
 }
 .plain-list { display: grid; gap: .35rem; margin: .4rem 0 1.25rem; padding-left: 1.25rem; }
 .price-card .button { margin-top: auto; }
+
+.vorschau-figure {
+  margin: 1.5rem 0 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: .75rem;
+  background: var(--surface);
+  box-shadow: 0 12px 30px rgb(24 24 27 / 8%);
+}
+.vorschau-figure img { display: block; width: 100%; height: auto; }
+.vorschau-figure figcaption { padding: .85rem 1rem; color: var(--muted); font-size: .92rem; }
 
 .section-dark .todo-dark { color: #FFF7ED; background: #292524; border-left-color: var(--amber); }
 .section-dark .todo-dark strong, .section-dark .todo-inline { color: var(--amber); }
